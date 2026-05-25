@@ -1,0 +1,3 @@
+export const whoMe = (user) =>{
+    console.log(`${user} Your are Best of Programmers The B+ 😁😎`)
+}
